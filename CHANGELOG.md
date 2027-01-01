@@ -1,3 +1,10 @@
+## [2.4.2](https://github.com/eik-lib/sink-memory/compare/v2.4.1...v2.4.2) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @eik/common to v5.2.3 ([#113](https://github.com/eik-lib/sink-memory/issues/113)) ([1476f72](https://github.com/eik-lib/sink-memory/commit/1476f72eca00934a738413b4c44da7cf8cb4b6d7))
+
 ## [2.4.1](https://github.com/eik-lib/sink-memory/compare/v2.4.0...v2.4.1) (2026-11-03)
 
 
